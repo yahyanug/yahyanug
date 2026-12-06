@@ -65,14 +65,15 @@
   <br />
   intuition shapes my perspective,
   <br />
-  and curiosity drives my improvement.
+  and curiosity drives my continuous growth.
 </p>
+
 <h4 align="center">Personal Strengths</h4>
 
 <p align="center">
-  <b>Visual Awareness · Aesthetic Judgment · Attention to Detail 
+  Visual Awareness · Aesthetic Judgment · Attention to Detail
   <br />
-  Design Consistency · User-Oriented Thinking</b>
+  Design Consistency · User-Oriented Thinking
 </p>
 
 <p align="center">
@@ -95,7 +96,7 @@
 
 <br />
 
-<h3 align="center">Communication Languages</h3>
+<h3 align="center">Languages</h3>
 
 <p align="center">
   <b>English</b> — Professional Working Proficiency
