@@ -3,19 +3,25 @@
   <img src="./assets/banner.gif" width="100%" alt="Yahya Nugroho - Backend Engineer" />
 </p>
 
+
 <h4 align="center">ENGINEERING PHILOSOPHY</h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROBLEM-9D3948?style=for-the-badge" alt="Problem" />
-  <img src="https://img.shields.io/badge/ANALYZE-29486A?style=for-the-badge" alt="Analyze" />
-  <img src="https://img.shields.io/badge/IMPLEMENT-29486A?style=for-the-badge" alt="Implement" />
-  <img src="https://img.shields.io/badge/TEST-29486A?style=for-the-badge" alt="Test" />
-  <img src="https://img.shields.io/badge/SOLVE-217C59?style=for-the-badge" alt="Solve" />
+  <img src="https://img.shields.io/badge/PROBLEM-9D3948?style=for-the-badge" height="28" alt="Problem" />
+  <img src="./assets/arrow.svg" height="28" alt="→" />
+  <img src="https://img.shields.io/badge/ANALYZE-29486A?style=for-the-badge" height="28" alt="Analyze" />
+  <img src="./assets/arrow.svg" height="28" alt="→" />
+  <img src="https://img.shields.io/badge/IMPLEMENT-29486A?style=for-the-badge" height="28" alt="Implement" />
+  <img src="./assets/arrow.svg" height="28" alt="→" />
+  <img src="https://img.shields.io/badge/TEST-29486A?style=for-the-badge" height="28" alt="Test" />
+  <img src="./assets/arrow.svg" height="28" alt="→" />
+  <img src="https://img.shields.io/badge/SOLVE-217C59?style=for-the-badge" height="28" alt="Solve" />
 </p>
 
 <p align="center">
   <i>Every problem is an opportunity to engineer a better solution.</i>
 </p>
+
 
 ---
 
