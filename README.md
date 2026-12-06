@@ -68,6 +68,8 @@
   and curiosity drives my continuous growth.
 </p>
 
+<br />
+
 <h4 align="center">Personal Strengths</h4>
 
 <p align="center">
@@ -80,7 +82,42 @@
   <i>Good software is not only functional, but also intuitive and meaningful to its users.</i>
 </p>
 
+<br />
+
+<h3 align="center">Academic Background</h3>
+
+<p align="center">
+  🎓 Bachelor's Degree in Computer Engineering
+  <br />
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Universitas+Dinamika+Surabaya">
+    <b>Universitas Dinamika</b>
+  </a>
+  · Surabaya, Indonesia
+</p>
+
+<p align="center">
+  <b>Areas of Study</b>
+  <br />
+  Computer Networking · Control Systems
+  <br />
+  Programmable Logic Controllers (PLC)
+  <br />
+  Internet of Things (IoT) · Microcontrollers
+</p>
+
 ---
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <b>English</b> — Professional Working Proficiency
+  <br />
+  <b>Indonesian</b> — Native
+  <br />
+  <b>Javanese</b> — Native
+</p>
+
+<br />
 
 <h3 align="center">Open for Collaboration</h3>
 
@@ -92,18 +129,6 @@
   Backend Development · API Development &amp; Integration
   <br />
   Microservices Development · Custom Software Solutions
-</p>
-
-<br />
-
-<h3 align="center">Languages</h3>
-
-<p align="center">
-  <b>English</b> — Professional Working Proficiency
-  <br />
-  <b>Indonesian</b> — Native
-  <br />
-  <b>Javanese</b> — Native
 </p>
 
 <br />
