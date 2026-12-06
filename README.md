@@ -68,9 +68,13 @@
 <h4 align="center">Personal Strengths</h4>
 
 <p align="center">
-  Visual Awareness · Aesthetic Judgment · Attention to Detail
+  <b>Visual Awareness · Aesthetic Judgment · Attention to Detail 
   <br />
-  Design Consistency · User-Oriented Thinking
+  Design Consistency · User-Oriented Thinking</b>
+</p>
+
+<p align="center">
+  <i>Good software is not only functional, but also intuitive and meaningful to its users.</i>
 </p>
 
 ---
