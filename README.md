@@ -137,6 +137,16 @@
   Microservices Development · Custom Software Solutions
 </p>
 
+<p align="center">
+  📍 Based in
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Semarang+Indonesia">Semarang</a>
+  /
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Surabaya+Indonesia">Surabaya</a>,
+  Indonesia
+  <br />
+  <i>Open to On-site, Hybrid, and Remote</i>
+</p>
+
 <br />
 
 <h3 align="center">Connect with Me</h3>
