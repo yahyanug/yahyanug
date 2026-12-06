@@ -24,12 +24,12 @@
 <p align="center">
   <b>Backend Development · Microservices Architecture</b>
   <br />
-  RESTful API Design · Event-Driven Architecture · Third-Party System Integration
+  RESTful API Design · Event-Driven Architecture · System Integration
   <br />
-  Database Design · Performance Optimization · Clean Code &amp; Maintainability
+  Database Design · Performance Optimization · Clean Code
 </p>
 
----
+<br />
 
 <h3 align="center">Technical Skills</h3>
 
@@ -54,14 +54,31 @@
 
 ---
 
+<h3 align="center">About Me</h3>
+
+<p align="center">
+  <b>Backend Engineer · Analytical Mindset · Design Intuition</b>
+</p>
+
+<p align="center">
+  I build reliable software and value visual consistency,
+  functionality, and user experience.
+</p>
+
+<h4 align="center">Personal Strengths</h4>
+
+<p align="center">
+  Visual Awareness · Aesthetic Judgment · Attention to Detail
+  <br />
+  Design Consistency · User-Oriented Thinking
+</p>
+
+---
+
 <h3 align="center">Open for Collaboration</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AVAILABLE_FOR_PROJECTS-217C59?style=flat-square" alt="Available for Projects" />
-</p>
-
-<p align="center">
-  Available for freelance projects and software engineering collaborations.
 </p>
 
 <p align="center">
@@ -70,7 +87,7 @@
   Microservices Development · Custom Software Solutions
 </p>
 
----
+<br />
 
 <h3 align="center">Communication Languages</h3>
 
@@ -78,21 +95,21 @@
   <b>English</b> — Professional Working Proficiency
   <br />
   <b>Indonesian</b> — Native
-  &nbsp;·&nbsp;
+  <br />
   <b>Javanese</b> — Native
 </p>
 
----
+<br />
 
 <h3 align="center">Connect with Me</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yahya-nugroho-6620831a0/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-29486A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:yahya.nugroho.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-9D3948?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
