@@ -61,10 +61,12 @@
 </p>
 
 <p align="center">
-  I build reliable software and value visual consistency,
-  functionality, and user experience.
+  Logic guides my decisions,
+  <br />
+  intuition shapes my perspective,
+  <br />
+  and curiosity drives my improvement.
 </p>
-
 <h4 align="center">Personal Strengths</h4>
 
 <p align="center">
