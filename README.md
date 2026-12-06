@@ -28,7 +28,9 @@
 <h3 align="center">Engineering Focus</h3>
 
 <p align="center">
-  <b>Backend Development · Microservices Architecture</b>
+  <b>Backend Development · Software Architecture</b>
+  <br />
+  Monolith · Modular Monolith · Microservices
   <br />
   RESTful API Design · Event-Driven Architecture · System Integration
   <br />
