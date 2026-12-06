@@ -2,19 +2,20 @@
   <img src="./assets/banner.gif" width="100%" alt="Yahya Nugroho - Backend Engineer" />
 </p>
 
+
 ---
 
-<h4 align="center">ENGINEERING PHILOSOPHY</h4>
+<h2 align="center">ENGINEERING PHILOSOPHY</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PROBLEM-9D3948?style=for-the-badge" alt="Problem" />
-  →
+  &nbsp;›&nbsp;
   <img src="https://img.shields.io/badge/ANALYZE-29486A?style=for-the-badge" alt="Analyze" />
-  →
+  &nbsp;›&nbsp;
   <img src="https://img.shields.io/badge/IMPLEMENT-29486A?style=for-the-badge" alt="Implement" />
-  →
+  &nbsp;›&nbsp;
   <img src="https://img.shields.io/badge/TEST-29486A?style=for-the-badge" alt="Test" />
-  →
+  &nbsp;›&nbsp;
   <img src="https://img.shields.io/badge/SOLVE-217C59?style=for-the-badge" alt="Solve" />
 </p>
 
@@ -27,14 +28,10 @@
 <h2 align="center">Engineering Focus</h2>
 
 <p align="center">
-  Backend Development<br />
-  Microservices Architecture<br />
-  RESTful API Design<br />
-  Event-Driven Architecture<br />
-  Third-Party System Integration<br />
-  Database Design<br />
-  Application Performance Optimization<br />
-  Clean Code &amp; Maintainability
+  Backend Development &nbsp;·&nbsp; Microservices Architecture<br />
+  RESTful API Design &nbsp;·&nbsp; Event-Driven Architecture<br />
+  Third-Party System Integration &nbsp;·&nbsp; Database Design<br />
+  Performance Optimization &nbsp;·&nbsp; Clean Code &amp; Maintainability
 </p>
 
 ---
@@ -42,14 +39,16 @@
 <h2 align="center">Open for Collaboration</h2>
 
 <p align="center">
-  Available for freelance projects and software engineering collaborations.
+  <img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_PROJECTS-217C59?style=flat-square" alt="Available for Projects" />
 </p>
 
 <p align="center">
-  Backend Development<br />
-  API Development &amp; Integration<br />
-  Microservices Development<br />
-  Custom Software Solutions
+  <i>Available for freelance projects and software engineering collaborations.</i>
+</p>
+
+<p align="center">
+  Backend Development &nbsp;·&nbsp; API Development &amp; Integration<br />
+  Microservices Development &nbsp;·&nbsp; Custom Software Solutions
 </p>
 
 ---
