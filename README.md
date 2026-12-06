@@ -115,6 +115,10 @@
     <img src="https://img.shields.io/badge/LinkedIn-29486A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
+  <a href="https://www.facebook.com/ynugi/">
+    <img src="https://img.shields.io/badge/Facebook-29486A?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  &nbsp;
   <a href="mailto:yahya.nugroho.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-9D3948?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
