@@ -1,9 +1,3 @@
-
-<p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Yahya Nugroho - Backend Engineer" />
-</p>
-
-
 <h4 align="center">ENGINEERING PHILOSOPHY</h4>
 
 <p align="center">
@@ -90,32 +84,3 @@
     <img src="https://img.shields.io/badge/Email-9D3948?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
----
-
-<div align="center">
-
-<details>
-  <summary><b>Banner &amp; Asset Credits</b></summary>
-
-  <h4>Sprite Assets</h4>
-
-  <p>
-    Zero — Mega Man X5<br />
-    Hover Gunner — Mega Man X5<br />
-    Group Jet — Mega Man X6
-  </p>
-
-  <p>
-    Original character and enemy sprites belong to Capcom.
-    <br />
-    Sprite sheets sourced from The Spriters Resource.
-  </p>
-
-  <p>
-    This is a fan-made profile customization and is not affiliated with Capcom.
-  </p>
-
-</details>
-
-</div>
