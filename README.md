@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.gif" width="100%" alt="Yahya Nugroho - Backend Engineer" />
+</p>
+
 <h4 align="center">ENGINEERING PHILOSOPHY</h4>
 
 <p align="center">
